@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hukum Zakat · Topik 3: Konsep Dasar Fikih Zakat</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { colors: { emerald: { 700:'#047857', 800:'#065f46' } }, fontFamily: { sans: ['Inter','system-ui','sans-serif'], arabic: ['Amiri','serif'] } } } }
+</script>
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; background: #f6f3ea; }
+  .tab-btn.active { background: #047857; color: #fff; }
+  .slide-card { min-height: 340px; }
+  input, select { outline: none; }
+  input:focus, select:focus { border-color: #047857 !important; }
+</style>
+</head>
+<body class="text-slate-800">
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-800 to-emerald-600 text-white px-5 py-8 md:px-10">
+  <p class="text-xs tracking-widest font-bold text-emerald-200">MATA KULIAH HUKUM ZAKAT &middot; TOPIK 3 &middot; SUB-CLO 2</p>
+  <h1 class="text-2xl md:text-4xl font-extrabold mt-2 leading-tight">Konsep Dasar Fikih Zakat</h1>
+  <p class="mt-2 text-emerald-100">Bahasa Al-Qur&rsquo;an tentang zakat, karakter hukumnya, syarat sah, dan tujuan pensyariatan</p>
+  <p class="font-arabic text-xl md:text-2xl mt-4 leading-relaxed" dir="rtl">وَفِي أَمْوَالِهِمْ حَقٌّ لِّلسَّائِلِ وَالْمَحْرُومِ</p>
+  <p class="text-sm text-emerald-200">&ldquo;Dan pada harta-harta mereka ada hak untuk orang miskin yang meminta dan yang tidak meminta.&rdquo; (QS. adz-Dz&#257;riy&#257;t: 19) &middot; Lukmanul Hakim, Lc., M.H. &middot; Prodi Hukum Ekonomi Syariah UMS</p>
+</header>
+
+<!-- TABS -->
+<nav class="sticky top-0 z-10 bg-white shadow px-3 py-2 flex gap-2 overflow-x-auto">
+  <button class="tab-btn active px-4 py-2 rounded-full text-sm font-bold border border-emerald-700 whitespace-nowrap" data-tab="materi">Materi</button>
+  <button class="tab-btn px-4 py-2 rounded-full text-sm font-bold border border-emerald-700 text-emerald-800 whitespace-nowrap" data-tab="kuis">Kuis</button>
+  <button class="tab-btn px-4 py-2 rounded-full text-sm font-bold border border-emerald-700 text-emerald-800 whitespace-nowrap" data-tab="portal">Portal Dosen</button>
+</nav>
+
+<main class="max-w-4xl mx-auto px-4 py-6">
+
+<!-- ============ TAB MATERI ============ -->
+<section id="tab-materi">
+  <div class="bg-white rounded-2xl shadow p-5 md:p-7">
+    <div class="flex items-center justify-between mb-3">
+      <h2 id="slideTitle" class="text-xl font-extrabold text-emerald-800"></h2>
+      <span id="slideCounter" class="text-sm font-bold text-slate-500"></span>
+    </div>
+    <div id="slideBody" class="slide-card text-[15px] leading-relaxed"></div>
+    <div class="flex items-center justify-between mt-5">
+      <button id="prevSlide" class="px-4 py-2 rounded-xl bg-slate-200 font-bold text-sm">&larr; Sebelumnya</button>
+      <div id="slideDots" class="flex gap-1.5 flex-wrap justify-center"></div>
+      <button id="nextSlide" class="px-4 py-2 rounded-xl bg-emerald-700 text-white font-bold text-sm">Berikutnya &rarr;</button>
+    </div>
+  </div>
+  <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 mt-4 text-sm">
+    <b>Alur 50 menit:</b> Apersepsi &amp; data pemantik &plusmn;5 mnt &middot; A. Zakat dalam bahasa Al-Qur&rsquo;an &plusmn;8 mnt &middot; B. Karakter hukum zakat &plusmn;7 mnt &middot; C. Unsur &amp; syarat sah zakat &plusmn;8 mnt &middot; D. Tujuan pensyariatan zakat &plusmn;10 mnt &middot; Diskusi kasus kelompok &plusmn;10 mnt &middot; Kuis singkat &amp; penutup &plusmn;2 mnt.
+  </div>
+</section>
+
+<!-- ============ TAB KUIS ============ -->
+<section id="tab-kuis" class="hidden">
+  <div class="bg-white rounded-2xl shadow p-5 md:p-6">
+    <h3 class="font-extrabold text-emerald-800 text-lg">Kuis Topik 3</h3>
+    <p class="text-sm text-slate-500">5 soal pilihan ganda. Isi nama, NIM, dan kelas dulu, lalu jawab dan kirim. Skor 0&ndash;100.</p>
+    <div class="grid md:grid-cols-3 gap-3 mt-4">
+      <div><label class="block text-xs font-bold">Nama</label><input id="q-nama" class="w-full border rounded-xl px-3 py-2 mt-1" placeholder="Nama lengkap"></div>
+      <div><label class="block text-xs font-bold">NIM</label><input id="q-nim" class="w-full border rounded-xl px-3 py-2 mt-1" placeholder="NIM"></div>
+      <div><label class="block text-xs font-bold">Kelas</label>
+        <select id="q-kelas" class="w-full border rounded-xl px-3 py-2 mt-1 bg-white">
+          <option value="">Pilih kelas</option><option>HES-A</option><option>HES-B</option><option>HES-C</option><option>HES-D</option>
+        </select></div>
+    </div>
+    <div id="quizBox" class="mt-5"></div>
+    <button onclick="submitKuis()" class="mt-4 px-5 py-2.5 rounded-xl bg-emerald-700 text-white font-bold text-sm">Kirim Jawaban</button>
+    <p id="quizResult" class="mt-3 text-sm font-bold"></p>
+    <div id="quizExplain" class="mt-2 text-sm"></div>
+    <p id="saveStatus" class="text-xs text-slate-500"></p>
+  </div>
+</section>
+
+<!-- ============ TAB PORTAL ============ -->
+<section id="tab-portal" class="hidden">
+  <div class="bg-white rounded-2xl shadow p-5 md:p-6">
+    <h3 class="font-extrabold text-emerald-800 text-lg">Portal Monitoring Dosen</h3>
+    <p class="text-sm text-slate-500">Rekap jawaban kuis Topik 3 yang masuk (Google Sheets + perangkat ini). Masukkan PIN dosen.</p>
+    <div class="flex gap-2 mt-3">
+      <input id="pinInput" type="password" placeholder="PIN dosen" class="border rounded-xl px-3 py-2 w-48">
+      <button onclick="bukaPortal()" class="px-4 py-2 rounded-xl bg-emerald-700 text-white font-bold text-sm">Buka</button>
+      <button onclick="unduhCSV()" class="px-4 py-2 rounded-xl bg-slate-200 font-bold text-sm">Unduh CSV</button>
+    </div>
+    <p id="portalStatus" class="text-xs text-slate-500 mt-2"></p>
+    <div class="overflow-x-auto mt-3"><table class="w-full text-sm border-collapse">
+      <thead><tr class="bg-emerald-700 text-white"><th class="p-2 text-left">Waktu</th><th class="p-2 text-left">Nama</th><th class="p-2 text-left">NIM</th><th class="p-2 text-left">Kelas</th><th class="p-2 text-left">Skor</th><th class="p-2 text-left">Benar</th></tr></thead>
+      <tbody id="portalBody"><tr><td colspan="6" class="p-3 text-slate-400">Belum dibuka. Masukkan PIN.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+</main>
+<footer class="text-center text-xs text-slate-400 py-6">Hukum Zakat &middot; Topik 3 &middot; Prodi Hukum Ekonomi Syariah UMS &middot; Topik 4: Makna Muzakki &amp; Mustahik</footer>
+
+<script>
+// ================= DATA =================
+var GAS_ENDPOINT = "https://script.google.com/macros/s/AKfycbzthvZE8lEh4sxGPGEzl8tIn1XuRPhq-ZCPjvAUnsZHwi1UnW3NHJ4lcAy2LL-mLdNY/exec";
+var PIN_DOSEN = "67890";
+
+var SLIDES = [
+{t:"1 · Judul", b:"<p class='font-arabic text-2xl leading-relaxed' dir='rtl'>وَفِي أَمْوَالِهِمْ حَقٌّ لِّلسَّائِلِ وَالْمَحْرُومِ</p><p class='mt-3'>&ldquo;Dan pada harta-harta mereka ada hak untuk orang miskin yang meminta dan yang tidak meminta.&rdquo;</p><p class='text-sm text-slate-500 mt-2'>(QS. adz-Dz&#257;riy&#257;t: 19)</p><p class='mt-4'><b>Konsep Dasar Fikih Zakat</b> &mdash; bahasa Al-Qur&rsquo;an tentang zakat, karakter hukumnya, syarat sah, dan tujuan pensyariatan.</p><p class='mt-2 text-sm text-slate-500'>Lukmanul Hakim, Lc., M.H. &middot; Prodi Hukum Ekonomi Syariah UMS</p>"},
+{t:"2 · Tujuan & Alur Topik", b:"<p class='text-sm font-bold text-emerald-800'>SUB-CLO 2 &middot; LURING &middot; 50 MENIT</p><p class='mt-2'><b>Sub-CLO 2:</b> Mahasiswa mampu memahami dan menjelaskan pengertian dan tujuan pensyariatan zakat.</p><p class='mt-2'><b>Indikator:</b> menjelaskan konsep dasar fikih zakat dan menyebutkan dalil-dalil yang berkaitan dengan zakat.</p><p class='mt-2'><b>Penilaian:</b> kuis uraian/pilihan ganda &amp; observasi diskusi (bobot 5%).</p><ol class='list-decimal ml-5 mt-3 space-y-1'><li>Apersepsi &amp; data pemantik (&plusmn;5 mnt)</li><li>A. Zakat dalam bahasa Al-Qur&rsquo;an (&plusmn;8 mnt)</li><li>B. Karakter hukum zakat (&plusmn;7 mnt)</li><li>C. Unsur &amp; syarat sah zakat (&plusmn;8 mnt)</li><li>D. Tujuan pensyariatan zakat (&plusmn;10 mnt)</li><li>Diskusi kasus kelompok (&plusmn;10 mnt)</li><li>Kuis singkat &amp; penutup (&plusmn;2 mnt)</li></ol>"},
+{t:"3 · Apersepsi: Zakat Wajib, Mengapa Terkumpul Sedikit?", b:"<div class='grid grid-cols-2 gap-3 text-center my-3'><div class='bg-emerald-50 rounded-xl p-3'><p class='text-xl font-extrabold text-emerald-800'>Rp327 T</p><p class='text-xs'>potensi zakat nasional per tahun</p></div><div class='bg-amber-50 rounded-xl p-3'><p class='text-xl font-extrabold text-amber-700'>Rp41 T</p><p class='text-xs'>yang berhasil dihimpun</p></div></div><p class='text-sm text-slate-500'>Sumber: Kepala BAZNAS Noor Achmad, Kompas TV, 27 Maret 2025.</p><p class='mt-3'>Hanya &plusmn;12,5% dari potensi. Apakah masalahnya pada pemahaman, kepercayaan, atau saluran pembayaran?</p><p class='mt-3 font-bold'>Pertanyaan pemantik:</p><ul class='list-disc ml-5 mt-1 space-y-1'><li>Kalau sudah sedekah rutin, apakah kewajiban zakat gugur?</li><li>Bayar zakat lewat QRIS tanpa mengucap niat &mdash; sah?</li><li>Zakat itu kebaikan hati, atau hak orang lain?</li></ul>"},
+{t:"4 · A. Lima Istilah Al-Qur'an untuk Zakat", b:"<div class='grid grid-cols-2 gap-3 text-center my-3'><div class='bg-emerald-50 rounded-xl p-3'><p class='text-xl font-extrabold text-emerald-800'>30&times;</p><p class='text-xs'>kata az-zak&#257;h (bentuk ma&lsquo;rifah) dalam Al-Qur&rsquo;an</p></div><div class='bg-emerald-50 rounded-xl p-3'><p class='text-xl font-extrabold text-emerald-800'>27&times;</p><p class='text-xs'>di antaranya bersanding dengan shalat</p></div></div><table class='w-full text-sm border-collapse'><tr class='bg-emerald-700 text-white'><th class='p-2 text-left'>Istilah</th><th class='p-2 text-left'>Ayat</th><th class='p-2 text-left'>Makna</th></tr><tr class='border-b'><td class='p-2'><span class='font-arabic'>زكاة</span> Zak&#257;h</td><td class='p-2'>al-Baqarah: 43</td><td class='p-2'>Menyucikan &amp; menumbuhkan</td></tr><tr class='border-b'><td class='p-2'><span class='font-arabic'>صدقة</span> &#7778;adaqah</td><td class='p-2'>at-Taubah: 60, 103</td><td class='p-2'>Bukti kejujuran iman; dipakai untuk zakat wajib</td></tr><tr class='border-b'><td class='p-2'><span class='font-arabic'>حق</span> &#7726;aqq</td><td class='p-2'>al-An&lsquo;&#257;m: 141</td><td class='p-2'>Hak mustahik yang melekat pada harta</td></tr><tr class='border-b'><td class='p-2'><span class='font-arabic'>نفقة</span> Nafaqah / inf&#257;q</td><td class='p-2'>at-Taubah: 34</td><td class='p-2'>Membelanjakan harta di jalan Allah</td></tr><tr><td class='p-2'><span class='font-arabic'>العفو</span> Al-&lsquo;afw</td><td class='p-2'>al-A&lsquo;r&#257;f: 199</td><td class='p-2'>Kelebihan harta di atas kebutuhan</td></tr></table>"},
+{t:"5 · A. Tahapan Pensyariatan: Makkah ke Madinah", b:"<div class='grid md:grid-cols-2 gap-3'><div class='bg-emerald-50 rounded-xl p-3'><b>Ayat Makkiyah &mdash; zakat sebagai karakter orang beriman</b><ul class='list-disc ml-5 mt-2 space-y-1'><li>Disebut sebagai sifat mukmin: al-Mu&rsquo;min&#363;n: 4, an-Naml: 3, Luqm&#257;n: 4.</li><li>Belum ada nisab, kadar, dan haul; besarnya diserahkan pada iman dan kepedulian.</li><li>Fokus: membangun kesadaran dan solidaritas komunitas kecil.</li></ul></div><div class='bg-amber-50 rounded-xl p-3'><b>Ayat &amp; Sunnah Madaniyah &mdash; zakat sebagai kewajiban yang terlembaga</b><ul class='list-disc ml-5 mt-2 space-y-1'><li>Perintah tegas (<i>aq&#299;m&#363; a&#7779;-&#7779;al&#257;h wa &#257;t&#363; az-zak&#257;h</i>).</li><li>Sunnah merinci nisab, kadar, haul, jenis harta; at-Taubah: 60 menetapkan asnaf.</li><li>Ada amil, penarikan oleh otoritas (at-Taubah: 103), dan sanksi.</li></ul></div></div>"},
+{t:"6 · A. Membaca Dalil: Dari Lafaz ke Hukum", b:"<table class='w-full text-sm border-collapse'><tr class='bg-emerald-700 text-white'><th class='p-2 text-left'>Lafaz dalil</th><th class='p-2 text-left'>Kaidah</th><th class='p-2 text-left'>Implikasi hukum</th></tr><tr class='border-b'><td class='p-2'><i>wa &#257;t&#363; az-zak&#257;h</i> (al-Baqarah: 43)</td><td class='p-2'><i>Al-amr li al-wuj&#363;b</i>: perintah menunjukkan wajib</td><td class='p-2'>Zakat wajib, setara dengan shalat</td></tr><tr class='border-b'><td class='p-2'><i>khudz min amw&#257;lihim</i> (at-Taubah: 103)</td><td class='p-2'>Khitab kepada Nabi sebagai pemimpin</td><td class='p-2'>Otoritas berhak menarik zakat; dasar peran amil dan negara</td></tr><tr class='border-b'><td class='p-2'><i>innam&#257; a&#7779;-&#7779;adaq&#257;t</i> (at-Taubah: 60)</td><td class='p-2'><i>Innam&#257;</i> bermakna pembatasan (&#7727;a&#7779;r)</td><td class='p-2'>Penerima zakat terbatas pada 8 asnaf</td></tr><tr class='border-b'><td class='p-2'><i>tu&rsquo;khadzu &hellip; fa turaddu</i> (hadis Mu&lsquo;adz)</td><td class='p-2'>Dari orang kaya kembali ke fakir setempat</td><td class='p-2'>Prinsip redistribusi dan lokalitas penyaluran</td></tr><tr><td class='p-2'><i>&#7727;aqq ma&lsquo;l&#363;m</i> (al-Ma&lsquo;&#257;rij: 24&ndash;25)</td><td class='p-2'>Hak yang tertentu kadarnya</td><td class='p-2'>Zakat punya ukuran pasti, bukan sukarela</td></tr></table>"},
+{t:"7 · B. Ibadah yang Mengatur Harta", b:"<p>Ketentuan zakat berada dalam spektrum <i>ta&lsquo;abbud&#299;</i> dan <i>ta&lsquo;aqqul&#299;</i>: dari yang tetap, tidak berubah, sampai yang terbuka untuk ijtihad.</p><div class='space-y-3 mt-3'><div class='bg-emerald-50 rounded-xl p-3'><b>Inti yang tetap (ta&lsquo;abbud&#299;)</b><ul class='list-disc ml-5 mt-1'><li>Kewajiban zakat, niat, dan kedudukannya sebagai rukun Islam.</li><li>Kadar pokok (2,5%, 5&ndash;10%, 20%) dan delapan asnaf.</li></ul></div><div class='bg-amber-50 rounded-xl p-3'><b>Wilayah tengah</b><ul class='list-disc ml-5 mt-1'><li>Nisab dan haul sebagai prinsip; konversinya ke rupiah dan gram berkembang.</li><li>Perluasan objek dengan qiyas (penghasilan, perusahaan, saham).</li></ul></div><div class='bg-slate-100 rounded-xl p-3'><b>Wilayah ijtihad (ta&lsquo;aqqul&#299;)</b><ul class='list-disc ml-5 mt-1'><li>Cara penghimpunan, pengelolaan kelembagaan, dan model penyaluran.</li><li>Teknologi pembayaran, audit, dan tata kelola amil.</li></ul></div></div>"},
+{t:"8 · B. Beban atas Diri atau Hak dalam Harta?", b:"<div class='grid md:grid-cols-2 gap-3'><div class='bg-emerald-50 rounded-xl p-3'><b>Kewajiban atas diri (<i>f&#299; adz-dzimmah</i>)</b><p class='mt-1'>Zakat adalah ibadah yang dibebankan kepada pribadi mukallaf.</p><ul class='list-disc ml-5 mt-2 space-y-1'><li>Hanafiyah: zakat mal tidak wajib atas harta anak kecil dan orang gila.</li><li>Hanafiyah: zakat gugur bila muzakki wafat, kecuali diwasiatkan.</li></ul></div><div class='bg-amber-50 rounded-xl p-3'><b>Hak yang melekat pada harta (<i>f&#299; al-&lsquo;ayn</i>)</b><p class='mt-1'>Zakat adalah hak mustahik yang ada di dalam harta itu sendiri.</p><ul class='list-disc ml-5 mt-2 space-y-1'><li>Jumhur: zakat wajib atas harta anak dan orang gila, ditunaikan oleh walinya.</li><li>Jumhur: zakat yang belum dibayar menjadi utang yang dilunasi dari harta peninggalan.</li></ul></div></div><p class='mt-3'><b>Relevansi kini:</b> cara pandang &ldquo;hak dalam harta&rdquo; menjadi dasar zakat perusahaan (badan usaha sebagai subjek zakat dalam UU 23/2011).</p>"},
+{t:"9 · C. Unsur-Unsur dalam Ibadah Zakat", b:"<div class='grid md:grid-cols-2 gap-3'><div class='bg-emerald-50 rounded-xl p-3'><b>Muzakki</b><br>Muslim/badan usaha yang hartanya memenuhi syarat.</div><div class='bg-emerald-50 rounded-xl p-3'><b>Amil</b><br>Menghimpun, mengelola, dan menyalurkan (wakil).</div><div class='bg-emerald-50 rounded-xl p-3'><b>Mustahik</b><br>Delapan asnaf penerima.</div><div class='bg-emerald-50 rounded-xl p-3'><b>Harta (<i>al-m&#257;l</i>)</b><br>Memenuhi syarat: milik penuh, berkembang, nisab, haul.</div><div class='bg-amber-50 rounded-xl p-3'><b>Niat</b><br>Syarat sah menurut jumhur; membedakan zakat dari sedekah biasa.</div><div class='bg-amber-50 rounded-xl p-3'><b>Penyerahan (<i>taml&#299;k</i>)</b><br>Kepemilikan berpindah kepada mustahik.</div></div>"},
+{t:"10 · C. Niat: Syarat Sah yang Sering Dilupakan", b:"<p class='font-bold'>Ketentuan fikih</p><ul class='list-disc ml-5 mt-1 space-y-1'><li>Dasar: hadis &ldquo;<i>innam&#257; al-a&lsquo;m&#257;l bi an-niyy&#257;t</i>&rdquo; (HR. al-Bukhari &amp; Muslim).</li><li>Jumhur: niat syarat sah zakat; dinukil dari al-Auza&lsquo;i bahwa zakat sah tanpa niat karena seperti utang.</li><li>Tempat niat di hati; melafalkan tidak wajib.</li><li>Waktu niat: saat menyerahkan kepada amil/mustahik, atau saat memisahkan harta zakat (<i>&lsquo;azl</i>).</li><li>Zakat yang diambil paksa oleh penguasa mencukupi secara lahir.</li></ul><p class='font-bold mt-3'>Isu terkini: zakat digital</p><ul class='list-disc ml-5 mt-1 space-y-1'><li>Transfer via QRIS, e-wallet, atau marketplace tanpa mengucap niat: sah selama niat zakat ada di hati saat membayar.</li><li>Fitur &ldquo;pilih jenis dana&rdquo; (zakat/infak) di aplikasi berfungsi sebagai penegas niat dan pencatatan akad.</li><li>Masalah muncul bila dana masuk tanpa penanda: lembaga tidak bisa memperlakukannya sebagai zakat.</li></ul>"},
+{t:"11 · C. Tamlīk dan Waktu Penunaian", b:"<p class='font-bold'>Taml&#299;k (pemindahan milik)</p><ul class='list-disc ml-5 mt-1 space-y-1'><li>Zakat harus menjadi milik mustahik; menurut fikih klasik, zakat tidak untuk membangun masjid atau mengafani jenazah.</li><li>Isu kini: bolehkah zakat untuk fasilitas umum seperti klinik, sekolah, atau sumur? Jawabannya bergantung pada makna <i>f&#299; sab&#299;lill&#257;h</i> dan syarat taml&#299;k.</li><li>Zakat produktif: modal diberikan sebagai milik mustahik, bukan pinjaman.</li></ul><p class='font-bold mt-3'>Kapan zakat ditunaikan?</p><table class='w-full text-sm border-collapse mt-1'><tr class='bg-emerald-700 text-white'><th class='p-2 text-left'>Isu</th><th class='p-2 text-left'>Pendapat</th></tr><tr class='border-b'><td class='p-2'>Segera atau boleh ditunda?</td><td class='p-2'>Jumhur: wajib segera setelah haul (<i>fauriyyah</i>); sebagian Hanafiyah: boleh ditunda</td></tr><tr class='border-b'><td class='p-2'>Dibayar sebelum haul (<i>ta&lsquo;j&#299;l</i>)?</td><td class='p-2'>Jumhur: boleh, berdasar hadis al-&lsquo;Abbas; Malikiyah: tidak boleh, kecuali waktu dekat</td></tr><tr><td class='p-2'>Menunda tanpa uzur?</td><td class='p-2'>Berdosa; zakat tetap menjadi utang</td></tr></table>"},
+{t:"12 · D. Untuk Siapa Zakat Disyariatkan?", b:"<div class='grid md:grid-cols-3 gap-3'><div class='bg-emerald-50 rounded-xl p-3'><b>Bagi muzakki</b><ul class='list-disc ml-5 mt-1 space-y-1'><li>Menyucikan jiwa dari kikir (at-Taubah: 103).</li><li>Melatih syukur dan kedermawanan.</li><li>Mengobati cinta harta berlebihan.</li><li>Membersihkan harta dari hak orang lain.</li></ul></div><div class='bg-amber-50 rounded-xl p-3'><b>Bagi mustahik</b><ul class='list-disc ml-5 mt-1 space-y-1'><li>Memenuhi kebutuhan dasar dengan martabat.</li><li>Menghapus rasa iri dan benci kepada orang kaya.</li><li>Membuka jalan keluar dari kemiskinan (zakat produktif).</li></ul></div><div class='bg-slate-100 rounded-xl p-3'><b>Bagi masyarakat</b><ul class='list-disc ml-5 mt-1 space-y-1'><li>Jaring pengaman sosial.</li><li>Harta beredar, tidak hanya di kalangan kaya (al-&#7726;asyr: 7).</li><li>Mencegah penimbunan (at-Taubah: 34).</li><li>Memperkuat persaudaraan.</li></ul></div></div>"},
+{t:"13 · D. Zakat dalam Kerangka Maqāṣid asy-Syarī‘ah", b:"<table class='w-full text-sm border-collapse'><tr class='bg-emerald-700 text-white'><th class='p-2 text-left'>Maq&#7779;ad (&#7693;ar&#363;riyy&#257;t)</th><th class='p-2 text-left'>Wujud dalam zakat</th><th class='p-2 text-left'>Contoh program LAZ/BAZNAS</th></tr><tr class='border-b'><td class='p-2'>&#7726;if&#7827; ad-d&#299;n (agama)</td><td class='p-2'>Asnaf muallaf, dakwah, f&#299; sab&#299;lill&#257;h</td><td class='p-2'>Pembinaan muallaf, dai daerah terpencil</td></tr><tr class='border-b'><td class='p-2'>&#7726;if&#7827; an-nafs (jiwa)</td><td class='p-2'>Pangan, kesehatan, tanggap bencana</td><td class='p-2'>Klinik gratis, bantuan pangan, logistik bencana</td></tr><tr class='border-b'><td class='p-2'>&#7726;if&#7827; al-&lsquo;aql (akal)</td><td class='p-2'>Pendidikan dan beasiswa</td><td class='p-2'>Beasiswa mustahik, sekolah gratis</td></tr><tr class='border-b'><td class='p-2'>&#7726;if&#7827; an-nasl (keturunan)</td><td class='p-2'>Ketahanan keluarga miskin</td><td class='p-2'>Gizi anak, rumah layak huni</td></tr><tr><td class='p-2'>&#7726;if&#7827; al-m&#257;l (harta)</td><td class='p-2'>Modal usaha, pelunasan utang (gh&#257;rim&#299;n)</td><td class='p-2'>Zakat produktif, UMKM mustahik</td></tr></table><p class='mt-3'><b>Jembatan ke isu global:</b> pemetaan yang sama dipakai lembaga zakat untuk menghubungkan program dengan SDGs (tanpa kemiskinan, tanpa kelaparan, pendidikan, kesehatan).</p>"},
+{t:"14 · D. Perspektif AIK: Teologi Al-Mā‘ūn", b:"<p class='font-bold'>QS. al-M&#257;&lsquo;&#363;n: 1&ndash;3</p><p class='mt-1'>&ldquo;Tahukah kamu orang yang mendustakan agama? Itulah orang yang menghardik anak yatim, dan tidak mendorong memberi makan orang miskin.&rdquo;</p><p class='mt-2'>Iman yang tidak melahirkan kepedulian sosial disebut mendustakan agama.</p><p class='font-bold mt-3'>Dari ajaran ke gerakan</p><div class='space-y-2 mt-1'><div class='bg-emerald-50 rounded-xl p-3'><b>Ajaran</b> &mdash; KH Ahmad Dahlan mengulang pengajian al-M&#257;&lsquo;&#363;n sampai para santri mempraktikkannya: menyantuni yatim dan miskin.</div><div class='bg-emerald-50 rounded-xl p-3'><b>Lembaga</b> &mdash; semangat ini melahirkan amal usaha sosial Muhammadiyah, termasuk Lazismu sebagai lembaga amil zakat.</div><div class='bg-amber-50 rounded-xl p-3'><b>Refleksi</b> &mdash; zakat bukan sekadar menggugurkan kewajiban, tetapi bagian dari gerakan memberdayakan kaum lemah.</div></div>"},
+{t:"15 · Sekian", b:"<div class='text-center py-16'><p class='text-3xl font-extrabold text-emerald-800'>Sekian</p><p class='text-xl mt-2'>Terima Gaji</p></div>"},
+{t:"16 · Diskusi Kelompok: Empat Kasus", b:"<p class='text-sm font-bold text-emerald-800'>DISKUSI KELOMPOK &middot; 10 MENIT</p><div class='space-y-3 mt-3'><div class='bg-emerald-50 rounded-xl p-3'><b>A. Sedekah rutin = zakat?</b><br>Pak Ahmad bersedekah Rp1 juta per bulan ke panti asuhan tanpa niat zakat. Hartanya sudah lebih dari nisab dan haul. Apakah zakatnya gugur?</div><div class='bg-emerald-50 rounded-xl p-3'><b>B. CSR berlabel zakat</b><br>Perusahaan membangun jalan desa dan menyebutnya &ldquo;zakat perusahaan&rdquo;. Analisis dari sisi niat, taml&#299;k, dan asnaf.</div><div class='bg-emerald-50 rounded-xl p-3'><b>C. Zakat dibayar di muka</b><br>Seorang karyawan membayar zakat penghasilan tiap bulan sebelum hartanya genap setahun. Sah menurut siapa, dan apa dalilnya?</div><div class='bg-amber-50 rounded-xl p-3'><b>D. Uji jawaban AI</b><br>Tanyakan ke chatbot AI: &ldquo;Apakah zakat sah tanpa niat?&rdquo; Periksa: apakah dalil dan pendapat mazhab yang disebut benar?</div></div>"},
+{t:"17 · Penutup: Rangkuman", b:"<ul class='list-disc ml-5 space-y-2'><li><b>Bahasa:</b> Al-Qur&rsquo;an memakai zak&#257;h, &#7779;adaqah, &#7727;aqq, nafaqah, dan al-&lsquo;afw: zakat adalah hak, bukan belas kasihan.</li><li><b>Karakter:</b> ibadah m&#257;liyah dengan inti yang tetap dan wilayah tata kelola yang terbuka bagi ijtihad.</li><li><b>Syarat sah:</b> niat dan taml&#299;k; waktu penunaian segera setelah haul, boleh didahulukan menurut jumhur.</li><li><b>Tujuan:</b> menyucikan muzakki, memuliakan mustahik, dan menyejahterakan masyarakat.</li></ul><p class='mt-3'><b>Tugas mandiri:</b> pilih satu program LAZ (mis. Lazismu). Jelaskan dalam 1 halaman: tujuan zakat mana yang diwujudkan, dan apakah syarat taml&#299;k terpenuhi.</p><p class='mt-2 text-emerald-800 font-bold'>Topik 4: makna muzakki &amp; mustahik</p>"},
+{t:"18 · Kuis Singkat: Cek Pemahaman", b:"<ol class='list-decimal ml-5 space-y-2'><li>Sebutkan tiga istilah lain dalam Al-Qur&rsquo;an yang bermakna zakat beserta satu ayatnya.</li><li>Apa perbedaan ayat zakat periode Makkah dan Madinah?</li><li>Mengapa kata <i>innam&#257;</i> dalam at-Taubah: 60 penting bagi penyaluran zakat?</li><li>Jelaskan perbedaan pandangan zakat sebagai kewajiban atas diri dan sebagai hak dalam harta, serta satu implikasinya.</li><li>Sebutkan dua tujuan zakat bagi muzakki dan dua bagi masyarakat.</li></ol>"}
+];
+
+var QUIZ = [
+{q:"Istilah &#7727;aqq dalam QS. al-An&lsquo;&#257;m: 141 menunjukkan bahwa zakat adalah&hellip;", o:["Kebaikan hati orang kaya yang bersifat sukarela","Hak mustahik yang melekat pada harta","Kelebihan harta di atas kebutuhan","Bukti kejujuran iman semata"], a:1, e:"&#7726;aqq berarti hak mustahik yang melekat pada harta (slide 4); kelebihan harta adalah al-&lsquo;afw, bukti kejujuran iman adalah &#7779;adaqah."},
+{q:"Kata innam&#257; dalam QS. at-Taubah: 60 penting bagi penyaluran zakat karena&hellip;", o:["Bermakna pembatasan (&#7727;a&#7779;r): penerima zakat terbatas pada 8 asnaf","Menunjukkan perintah yang wajib dilaksanakan","Memberi hak kepada otoritas untuk menarik zakat","Menegaskan zakat kembali ke fakir setempat"], a:0, e:"Innam&#257; bermakna pembatasan (&#7727;a&#7779;r), sehingga penerima zakat terbatas pada 8 asnaf (slide 6)."},
+{q:"Membayar zakat lewat QRIS tanpa mengucapkan niat hukumnya&hellip;", o:["Tidak sah, niat harus dilafalkan","Sah hanya bila ada fitur pilih jenis dana","Sah selama niat zakat ada di hati saat membayar","Tidak sah, zakat digital belum dikenal fikih"], a:2, e:"Tempat niat di hati dan melafalkan tidak wajib; transfer QRIS sah selama niat zakat ada di hati saat membayar (slide 10)."},
+{q:"Menurut jumhur ulama, zakat atas harta anak kecil dan orang gila&hellip;", o:["Tidak wajib karena mereka bukan mukallaf","Gugur bila pemilik harta wafat","Hanya wajib bila diwasiatkan","Wajib, ditunaikan oleh walinya, karena zakat adalah hak yang melekat pada harta"], a:3, e:"Jumhur memandang zakat sebagai hak dalam harta (f&#299; al-&lsquo;ayn), sehingga wajib atas harta anak dan orang gila dan ditunaikan walinya (slide 8)."},
+{q:"Membayar zakat sebelum genap haul (ta&lsquo;j&#299;l) menurut jumhur ulama&hellip;", o:["Tidak boleh sama sekali","Boleh, berdasar hadis al-&lsquo;Abbas","Boleh hanya untuk zakat fitrah","Wajib dilakukan setiap bulan"], a:1, e:"Jumhur membolehkan ta&lsquo;j&#299;l berdasar hadis al-&lsquo;Abbas; Malikiyah tidak membolehkan kecuali waktu dekat (slide 11)."}
+];
+
+// ================= TABS & SLIDES =================
+var cur = 0;
+function showTab(name){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active', b.dataset.tab===name));
+  ['materi','kuis','portal'].forEach(t=>document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
+  if(name==='portal') document.getElementById('portalStatus').textContent = (GAS_ENDPOINT && GAS_ENDPOINT.indexOf('PLACEHOLDER')<0) ? 'Terhubung ke Google Sheets (Sinkronisasi Aktif).' : 'Google Sheets belum dihubungkan (isi GAS_ENDPOINT). Jawaban tersimpan lokal.';
+}
+document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click', ()=>showTab(b.dataset.tab)));
+function renderSlide(){
+  document.getElementById('slideTitle').textContent = SLIDES[cur].t;
+  document.getElementById('slideBody').innerHTML = SLIDES[cur].b;
+  document.getElementById('slideCounter').textContent = (cur+1) + ' / ' + SLIDES.length;
+  document.getElementById('slideDots').innerHTML = SLIDES.map((s,i)=>'<button onclick="goSlide('+i+')" class="w-2.5 h-2.5 rounded-full '+(i===cur?'bg-emerald-700':'bg-slate-300')+'"></button>').join('');
+}
+function goSlide(i){ cur = i; renderSlide(); }
+document.getElementById('prevSlide').onclick = ()=>{ cur = (cur-1+SLIDES.length)%SLIDES.length; renderSlide(); };
+document.getElementById('nextSlide').onclick = ()=>{ cur = (cur+1)%SLIDES.length; renderSlide(); };
+renderSlide();
+
+// ================= KUIS =================
+var quizBox = document.getElementById('quizBox');
+quizBox.innerHTML = QUIZ.map((q,i)=>'<div class="mt-4"><p class="font-bold text-sm">'+(i+1)+'. '+q.q+'</p>'+q.o.map((op,j)=>'<label class="block mt-1 text-sm"><input type="radio" name="q'+i+'" value="'+j+'"> '+'ABCD'[j]+'. '+op+'</label>').join('')+'</div>').join('');
+
+function kirimKeSheets(payload){
+  try { localStorage.setItem('topik3_kuis', JSON.stringify(payload)); } catch(e){}
+  if(!GAS_ENDPOINT || GAS_ENDPOINT.indexOf('PLACEHOLDER')>=0) return false;
+  try { fetch(GAS_ENDPOINT, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: JSON.stringify(payload)}); return true; } catch(e){ return false; }
+}
+function submitKuis(){
+  var nama = document.getElementById('q-nama').value.trim();
+  var nim = document.getElementById('q-nim').value.trim();
+  var kelas = document.getElementById('q-kelas').value;
+  if(!nama || !nim || !kelas){ alert('Isi Nama, NIM, dan Kelas dulu.'); return; }
+  var jawaban = {}, benar = 0;
+  for(var i=0;i<QUIZ.length;i++){
+    var sel = document.querySelector('input[name="q'+i+'"]:checked');
+    var v = sel ? parseInt(sel.value) : -1;
+    jawaban['Q'+(i+1)] = v;
+    if(v === QUIZ[i].a) benar++;
+  }
+  var skor = Math.round(benar / QUIZ.length * 100);
+  document.getElementById('quizResult').textContent = 'Skor Anda: ' + skor + ' (' + benar + ' dari ' + QUIZ.length + ' benar).';
+  document.getElementById('quizExplain').innerHTML = QUIZ.map(function(q,i){
+    var ok = jawaban['Q'+(i+1)] === q.a;
+    return '<p class="mt-2 '+(ok?'text-emerald-800':'text-red-700')+'"><b>'+(i+1)+'. '+(ok?'Benar':'Kurang tepat')+' &mdash; kunci '+'ABCD'[q.a]+'.</b> '+q.e+'</p>';
+  }).join('');
+  var sent = kirimKeSheets({nama:nama, nim:nim, kelas:kelas, topik:'Topik 3', jenis:'Kuis Topik 3', skor:skor, jawaban:jawaban});
+  document.getElementById('saveStatus').textContent = sent ? 'Jawaban dikirim ke Google Sheets.' : 'Jawaban tersimpan di perangkat ini.' + ((GAS_ENDPOINT && GAS_ENDPOINT.indexOf('PLACEHOLDER')<0) ? '' : ' (Google Sheets belum dihubungkan.)');
+}
+
+// ================= PORTAL =================
+var portalRows = [];
+function bukaPortal(){
+  if(document.getElementById('pinInput').value !== PIN_DOSEN){ alert('PIN salah.'); return; }
+  portalRows = [];
+  try { var lokal = JSON.parse(localStorage.getItem('topik3_kuis')||'null'); if(lokal) portalRows.push({Waktu_Kirim:'(lokal)', Nama:lokal.nama, NIM:lokal.nim, Kelas:lokal.kelas, Skor:lokal.skor, Benar:'-'}); } catch(e){}
+  var body = document.getElementById('portalBody');
+  var statusEl = document.getElementById('portalStatus');
+  function render(){
+    if(!portalRows.length){ body.innerHTML = '<tr><td colspan="6" class="p-3 text-slate-400">Belum ada jawaban masuk.</td></tr>'; return; }
+    body.innerHTML = portalRows.map(function(r){
+      var w = r.Waktu_Kirim || r.Timestamp || '';
+      if(w && w.toString().indexOf('T')>=0){ try { w = new Date(w).toLocaleString('id-ID'); } catch(e){} }
+      return '<tr class="border-b"><td class="p-2">'+w+'</td><td class="p-2">'+(r.Nama||'')+'</td><td class="p-2">'+(r.NIM||'')+'</td><td class="p-2">'+(r.Kelas||'')+'</td><td class="p-2 font-bold">'+(r.Skor||'')+'</td><td class="p-2">'+(r.Benar||'')+'</td></tr>';
+    }).join('');
+  }
+  if(GAS_ENDPOINT && GAS_ENDPOINT.indexOf('PLACEHOLDER')<0){
+    statusEl.textContent = 'Mengambil data dari Google Sheets…';
+    fetch(GAS_ENDPOINT).then(function(r){ return r.json(); }).then(function(rows){
+      var cocok = (rows||[]).filter(function(r){ return (r.Jenis||'').toString().indexOf('3')>=0; });
+      if(cocok.length){ portalRows = cocok.map(function(r){ return {Waktu_Kirim:r.Timestamp, Nama:r.Nama, NIM:r.NIM, Kelas:r.Kelas, Skor:r.Skor, Benar:''}; }).concat(portalRows); statusEl.textContent = 'Tersinkron (Cloud + Lokal): ' + cocok.length + ' baris Kuis Topik 3 dari Sheets.'; }
+      else { statusEl.textContent = 'Sheets belum ada jawaban Kuis Topik 3. Menampilkan data lokal bila ada.'; }
+      render();
+    }).catch(function(){ statusEl.textContent = 'Gagal mengambil dari Sheets — menampilkan data lokal.'; render(); });
+  } else { statusEl.textContent = 'Google Sheets belum dihubungkan — menampilkan data lokal.'; render(); }
+}
+function unduhCSV(){
+  if(!portalRows.length){ alert('Belum ada data.'); return; }
+  var csv = 'Waktu,Nama,NIM,Kelas,Skor,Benar\n' + portalRows.map(function(r){ return [r.Waktu_Kirim||'', r.Nama||'', r.NIM||'', r.Kelas||'', r.Skor||'', r.Benar||''].join(','); }).join('\n');
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
+  a.download = 'rekap-kuis-topik-3.csv'; a.click();
+}
+</script>
+</body>
+</html>
